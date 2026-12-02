@@ -4,7 +4,6 @@
 
 Waiters take orders on their phones. Food goes straight to the **kitchen tablet**, drinks go to the **bar tablet**, and the waiter's phone buzzes the moment an order is ready. No paper tickets, no running back and forth.
 
-> **Note:** This is a showcase repository. The source code is kept in a private repository.
 > Screenshots, architecture and technical decisions are documented below.
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
