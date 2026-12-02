@@ -119,6 +119,6 @@ flowchart LR
 **Enes Çelik** · Computer Science student, Vistula University (Warsaw)
 
 - GitHub: [@steelxan](https://github.com/steelxan)
-- LinkedIn: *add your profile link*
+- LinkedIn: https://pl.linkedin.com/in/enes-%C3%A7elik-87997a2a3
 
 The source code is available on request.
